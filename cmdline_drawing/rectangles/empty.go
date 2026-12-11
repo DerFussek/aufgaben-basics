@@ -1,10 +1,28 @@
 package rectangles
 
+import "fmt"
+
 // Erwartet zwei Seitenlängen `height` und `width`.
 // Zeichnet ein Rechteck mit diesen Seitenlängen auf der Konsole.
 // Der Rand des Rechtecks soll aus `#`-Zeichen bestehen, der Innenraum soll leer sein.
 func DrawEmptyRectangle(height, width int) {
-	// TODO
+	for range width {
+		fmt.Print("#")
+	}
+	fmt.Println("")
+
+	for range height - 2 {
+		fmt.Print("#")
+		for range width - 2 {
+			fmt.Print(" ")
+		}
+		fmt.Println("#")
+	}
+
+	for range width {
+		fmt.Print("#")
+	}
+	fmt.Println("")
 }
 
 // REMARKS
